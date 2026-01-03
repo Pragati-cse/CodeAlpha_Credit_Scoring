@@ -1,0 +1,1 @@
+data.to_csv("credit.csv", index=False)
